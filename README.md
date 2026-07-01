@@ -1,0 +1,2 @@
+# RustServer
+Easyserver on RUST
